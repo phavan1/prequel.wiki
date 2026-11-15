@@ -1,5 +1,3 @@
-# Questions
-
 **Where is my data stored? Can anyone see it?**
 Only on your phone, inside the app. There's no account and no server, so nobody can see it, not even Phavan. Backups are files you save yourself. See [[Backups and new phones]].
 
