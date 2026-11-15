@@ -1,5 +1,3 @@
-# Backups and new phones
-
 **Everything you log lives only on your phone.** There's no account and no cloud copy, so nobody else can see your data. It also means that if your phone is lost, broken or wiped, your data goes with it, unless you've saved a backup.
 
 ## Save a backup (takes 10 seconds)
