@@ -1,5 +1,3 @@
-# A quick tour
-
 The tabs along the bottom are **Home, Days, Move, Mind** and **Me**.
 
 ## Home
