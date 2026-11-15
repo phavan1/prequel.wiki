@@ -1,5 +1,3 @@
-# Install Prequel
-
 Prequel is a web app: you add it to your home screen once, and from then on it opens like any other app, full screen and offline. There's nothing to download from an app store.
 
 ## iPhone
